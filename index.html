@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+    <!-- Icon libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/2.5.0/remixicon.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Your custom styles -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Other libraries -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css" />
+    <title>Portfolio</title>
+</head>
+
+
+<body>
+    <!-- ========== Start HEADER ========== -->
+
+    <nav class="navbar">
+        <a href="index.html" class="name">SAAD-BOUHAMOU</a>
+
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#stats">Stats</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#message">Message</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== End HEADER ========== -->
+
+
+
+    <!-- Start Home -->
+    <div id="home" class="container">
+        <div class="home">
+            <h1 class="title">SAAD-BOUHAMOU</h1>
+            <h3 class="subtitle">Saad Web Developer</h3>
+            <p class="desc">
+                I am Saad Bouhmou, a third-year undergraduate (Bachelor's)<br>
+                student and an aspiring web developer passionate about<br>
+                creating engaging and functional digital experiences.<Br>
+                I focus on frontend development and designing responsive<br>
+                user interfaces that adapt to all screens.
+            </p>
+            <div class="cv-download">
+                <a href="#" class="cv-btn">
+                    cv downloader <i class="fas fa-download"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="image-container">
+            <img src="./assets/image/photo profile.jpg" alt="Saad Bouhamou" class="profile-image">
+        </div>
+    </div>
+    <!-- End Home -->
+
+
+
+    <!-- Start Skills -->
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="frontend">Frontend</button>
+            <button class="tab" data-filter="backend">Backend</button>
+            <button class="tab" data-filter="tools">Tools</button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid">
+            <div class="skill-card frontend"><i class="fa-brands fa-html5"></i> HTML5</div>
+            <div class="skill-card frontend"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+            <div class="skill-card frontend"><i class="fa-brands fa-js"></i> JavaScript</div>
+            <div class="skill-card frontend"><i class="fa-brands fa-react"></i> React</div>
+            <!--<div class="skill-card frontend"><i class="fa-brands fa-vuejs"></i> Vue.js</div>-->
+            <div class="skill-card frontend"><i class="fa-brands fa-bootstrap"></i> Bootstrap</div>
+
+            <!--<div class="skill-card backend"><i class="fa-brands fa-node-js"></i> Node.js</div>
+            <div class="skill-card backend"><i class="fa-solid fa-server"></i> Express.js</div>
+            <div class="skill-card backend"><i class="fa-solid fa-database"></i> MongoDB</div>-->
+            <div class="skill-card backend"><i class="fa-solid fa-database"></i> MySQL</div>
+            <div class="skill-card backend"><i class="fa-solid fa-pen-nib"></i> PHP</div>
+            <!--<div class="skill-card backend"><i class="fa-brands fa-laravel"></i> Laravel</div>
+            <div class="skill-card backend"><i class="fa-brands fa-python"></i> Python</div>-->
+
+            <div class="skill-card tools"><i class="fa-brands fa-git-alt"></i> Git</div>
+            <div class="skill-card tools"><i class="fa-brands fa-github"></i> GitHub</div>
+            <div class="skill-card tools"><i class="fa-solid fa-code"></i> VS Code</div>
+            <div class="skill-card tools"><i class="fa-brands fa-docker"></i> Docker</div>
+            <div class="skill-card tools"><i class="fa-brands fa-figma"></i> Figma</div>
+            <div class="skill-card tools"><i class="fa-solid fa-pen-nib"></i> PHP</div>
+        </div>
+
+        <!-- Skills slider -->
+        <div class="slider">
+            <div class="slider-track">
+                <div class="slide"><i class="fa-brands fa-html5"></i></div>
+                <div class="slide"><i class="fa-brands fa-css3-alt"></i></div>
+                <div class="slide"><i class="fa-brands fa-js"></i></div>
+                <div class="slide"><i class="fa-brands fa-react"></i></div>
+                <div class="slide"><i class="fa-brands fa-node-js"></i></div>
+                <div class="slide"><i class="fa-brands fa-git-alt"></i></div>
+                <div class="slide"><i class="fa-brands fa-github"></i></div>
+                <div class="slide"><i class="fa-brands fa-docker"></i></div>
+                <div class="slide"><i class="fa-brands fa-laravel"></i></div>
+                <div class="slide"><i class="fa-brands fa-figma"></i></div>
+
+                <div class="slide"><i class="fa-brands fa-html5"></i></div>
+                <div class="slide"><i class="fa-brands fa-css3-alt"></i></div>
+                <div class="slide"><i class="fa-brands fa-js"></i></div>
+                <div class="slide"><i class="fa-brands fa-react"></i></div>
+                <div class="slide"><i class="fa-brands fa-node-js"></i></div>
+            </div>
+        </div>
+
+    </section>
+    <!-- End Skills -->
+
+
+
+    <!-- Start Projects -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+
+            <div class="card">
+                <img src="./assets/image/prj yamaha.png" alt="E-Commerce">
+                <div class="card-content">
+                    <h3>E-Commerce Mediazone-yamaha</h3>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag icon-tag">
+                            <a href="https://www.mediazone.ma/yamaha" target="_blank">
+                                <i class="ri-link"></i>
+                            </a>
+                        </span>
+                    </div>
+                    <p>E-commerce project for Yamaha musical products under the MediaZone brand, built with HTML, CSS, JavaScript, and Bootstrap.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/image/prj jbl.png" alt="Restaurant App">
+                <div class="card-content">
+                    <h3>E-Commerce Mediazone-JBL</h3>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Bootstrap</span>
+                        <span class="tag">AJAX</span>
+                        <span class="tag icon-tag">
+                            <a href="https://www.mediazone.ma/jbl#" target="_blank">
+                                <i class="ri-link"></i>
+                            </a>
+                        </span>
+                    </div>
+                    <p>Developed an e-commerce project for JBL products with API data fetching implemented via XML and AJAX.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/image/pro.png" alt="E-Commerce">
+                <div class="card-content">
+                    <h3>E-Commerce Mediazone-Landing Page</h3>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag icon-tag">
+                            <a href="https://saad-bou.github.io/Landing-Page-MediaZone-/" target="_blank">
+                                <i class="ri-link"></i>
+                            </a>
+                        </span>
+                    </div>
+                    <p>E-commerce landing page for MediaZone, designed with HTML, CSS, JavaScript.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="./assets/image/prj samsung.png" alt="Restaurant App">
+                <div class="card-content">
+                    <h3>E-Commerce Mediazone-Samsung</h3>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag icon-tag">
+                            <a href="https://www.mediazone.ma/samsung" target="_blank">
+                                <i class="ri-link"></i>
+                            </a>
+                        </span>
+                    </div>
+                    <p>E-commerce project for Samsung products under the MediaZone brand, built with HTML, CSS, JavaScript.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- End Projects -->
+
+
+
+    <!-- Start Stats -->
+    <section id="stats" class="stats-container">
+        <h2>Stats</h2>
+        <div class="stats">
+            <div class="stat">
+                <span data-target="5">0+</span>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat">
+                <span data-target="10">0+</span>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat">
+                <span data-target="40">0+</span>
+                <p>Tasks Finished</p>
+            </div>
+            <div class="stat">
+                <span data-target="1">0+</span>
+                <p>Years Experience</p>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div id="contact" class="contact">
+            <h3>Get In Touch</h3>
+            <div class="filters">
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="personal">Personal</button>
+                <button data-filter="business">Business</button>
+                <button data-filter="social">Social</button>
+            </div>
+
+            <div class="contacts">
+                <!-- Personal -->
+                <a href="mailto:bouhamousaad@gmail.com" class="contact-card personal">
+                    <i class="fa-solid fa-envelope"></i> bouhamousaad@gmail.com
+                </a>
+                <a href="tel:+212649409914" class="contact-card personal">
+                    <i class="fa-solid fa-phone"></i> +212 649 40 99 14
+                </a>
+
+                <!-- Business -->
+                <a href="mailto:bouhamousaad@gmail.com" class="contact-card business" target="_blank">
+                    <i class="fa-solid fa-briefcase"></i> bouhamousaad@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/saad-bouhamou-57a2402b4/" class="contact-card business"
+                    target="_blank">
+                    <i class="fa-brands fa-linkedin"></i> linkedin.com/SaadBouhamou
+                </a>
+                <a href="javascript:void(0)" class="contact-card business">
+                    <i class="fa-solid fa-globe"></i> bouhamousaad.com
+                </a>
+                <a href="https://export-download.canva.com/KlhY8/DAGY1RKlhY8/143/0-5866420081106978308.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH5AO7UJ26%2F20251016%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20251016T153203Z&X-Amz-Expires=20725&X-Amz-Signature=1f6e76f86d5679030e4309d61cfd65e510fcbc476e9ed95b9e2487a9fc0dc9b6&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27Developer%2520web.pdf&response-expires=Thu%2C%2016%20Oct%202025%2021%3A17%3A28%20GMT" class="contact-card business" download>
+                    <i class="fa-solid fa-file-arrow-down"></i> Download CV
+                </a>
+
+                <!-- Social -->
+                <a href="https://github.com/Saad-bou" class="contact-card social" target="_blank">
+                    <i class="fa-brands fa-github"></i> github.com/Saad-bou
+                </a>
+                <a href="javascript:void(0)" class="contact-card social">
+                    <i class="fa-brands fa-instagram"></i> Saad Bouhamou
+                </a>
+                <a href="https://twitter.com/BouhamouSaad" class="contact-card social" target="_blank">
+                    <i class="fa-brands fa-twitter"></i> Saad Bouhamou
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- End Stats -->
+
+
+
+    <!-- Start Footer -->
+
+    <footer id="message">
+        <div class="footer-container">
+            <h2>Send Message</h2>
+            <form class="cont-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject" required>
+                <textarea rows="4" placeholder="Your Message" required></textarea>
+                <button type="submit"><i class="ri-send-plane-fill"></i>Send Message</button>
+            </form>
+        </div>
+        <div class="cop">
+            <strong>© 2025 SAAD-BOUHAMOU. All Rights Reserved.</strong>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3.0.6/dist/isotope.pkgd.min.js"></script>
+
+
+    <!-- Local JavaScript Files -->
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
